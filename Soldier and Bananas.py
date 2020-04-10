@@ -1,5 +1,4 @@
-/*
-
+"""
 https://codeforces.com/problemset/problem/546/A
 
 
@@ -23,7 +22,7 @@ inputCopy
 3 17 4
 outputCopy
 13
-*/
+"""
 
 k,n,w=map(int,input().split())
 c=0
