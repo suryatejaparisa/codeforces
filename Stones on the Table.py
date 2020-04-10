@@ -1,4 +1,4 @@
-/*
+"""
 https://codeforces.com/problemset/problem/266/A
 
 A. Stones on the Table
@@ -33,7 +33,7 @@ BRBG
 outputCopy
 0
 
-*/
+"""
 
 n=int(input())
 s=input()
