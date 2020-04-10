@@ -1,4 +1,5 @@
-/*
+"""
+
 https://codeforces.com/problemset/problem/71/A
 
 A. Way Too Long Words
@@ -35,8 +36,7 @@ l10n
 i18n
 p43s
 
-*/
-
+"""
 
 n=int(input())
 for i in range(n):
