@@ -1,4 +1,5 @@
-/*
+"""
+
 https://codeforces.com/problemset/problem/116/A
 
 
@@ -31,7 +32,11 @@ inputCopy
 4 0
 outputCopy
 6
-*/
+
+
+"""
+
+
 import sys 
 n=int(input())
 ab=[[int(i) for i in input().split()]for j in range(n)]
