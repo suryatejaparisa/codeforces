@@ -1,4 +1,5 @@
-/*
+"""
+
 https://codeforces.com/problemset/problem/281/A
 
 A. Word Capitalization
@@ -25,7 +26,9 @@ inputCopy
 konjac
 outputCopy
 Konjac
-*/
+
+
+"""
 
 
 
