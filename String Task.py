@@ -1,4 +1,4 @@
-*/
+"""
 https://codeforces.com/problemset/problem/118/A
 
 A. String Task
@@ -34,8 +34,7 @@ inputCopy
 aBAcAba
 outputCopy
 .b.c.b
-
-*/
+"""
 
 s=input()
 ip="aeiouyAEIOUY"
