@@ -1,4 +1,7 @@
-/*https://codeforces.com/problemset/problem/69/A 
+"""
+
+
+https://codeforces.com/problemset/problem/69/A 
 
     
     A. Young Physicist
@@ -29,7 +32,8 @@ inputCopy
 2 -1 -3
 outputCopy
 YES
-*/
+
+"""
 
 
 n=int(input())
