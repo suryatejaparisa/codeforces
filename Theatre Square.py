@@ -1,4 +1,5 @@
-/*
+"""
+
 https://codeforces.com/problemset/problem/1/A
 
 
@@ -22,6 +23,6 @@ inputCopy
 6 6 4
 outputCopy
 4
-*/
+"""
 
 n,m,s=map(int,input().split());print(n//-s*(m//-s))
