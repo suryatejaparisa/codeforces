@@ -1,4 +1,5 @@
-*/
+"""
+
 
 https://codeforces.com/problemset/problem/231/A
 
@@ -37,8 +38,7 @@ In the first sample Petya and Vasya are sure that they know how to solve the fir
 
 In the second sample the friends will only implement the second problem, as Vasya and Tonya are sure about the solution.
 
-
-*/
+"""
 
 
 
